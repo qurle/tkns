@@ -1,0 +1,35 @@
+{
+  "name": "tkns",
+  "version": "0.0.0",
+  "description": "design tokens made for simple usage",
+  "keywords": [
+    "design",
+    "tokens"
+  ],
+  "homepage": "https://github.com/qurle/tkns#readme",
+  "bugs": {
+    "url": "https://github.com/qurle/tkns/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qurle/tkns.git"
+  },
+  "license": "GLWTPL",
+  "author": {
+    "name": "Nikita Denisov",
+    "email": "nick@qurle.net",
+    "url": "https://qurle.net"
+  },
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "rollup --config",
+    "dev": "rollup --config --watch"
+  },
+  "devDependencies": {
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/plugin-typescript": "^12.3.0",
+    "rollup": "^4.62.0",
+    "style-dictionary": "^5.4.4"
+  }
+}

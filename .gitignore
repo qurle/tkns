@@ -1,0 +1,50 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage directory used by tools like istanbul
+coverage
+coverage.json
+
+# npm 
+.npm
+node_modules/
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+*.env
+
+# next.js build output
+.next
+
+tmp
+
+# truffle
+build
+dist/
+rollup-cli/src/wallet-rollup-cli.json
+
+# vscode configuration
+.vscode
+rollup-cli/tools/resourcesBot/
+rollup-cli/tools/walletSlash.json
+rollup-cli/src/resources/
+rollup-cli/nonceJson.json
+rollup-cli/tools/gunners/config/
+
+# MacOS
+.DS_Store
