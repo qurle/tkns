@@ -1,6 +1,6 @@
 ## Context
 
-I am building the new design tokens system and i want it to be compliant with my older system https://github.com/VKCOM/vkui-tokens.
+I am building the new design tokens system and i want it to be compliant with my older system https://github.com/VKCOM/vkui-tokens (you can reference `../vkui-tokens` in READ-ONLY mode).
 
 ## Task
 

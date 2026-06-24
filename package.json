@@ -21,15 +21,14 @@
     "url": "https://qurle.net"
   },
   "type": "commonjs",
-  "main": "dist/index.js",
   "scripts": {
-    "build": "rollup --config",
-    "dev": "rollup --config --watch"
+    "build": "node src/build.mjs",
+    "dev": "node --watch src/build.mjs"
   },
   "devDependencies": {
-    "@rollup/plugin-json": "^6.1.0",
-    "@rollup/plugin-typescript": "^12.3.0",
-    "rollup": "^4.62.0",
     "style-dictionary": "^5.4.4"
+  },
+  "dependencies": {
+    "color": "^5.0.3"
   }
 }
